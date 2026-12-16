@@ -1,0 +1,27 @@
+
+[
+    {
+        "timestamp": "2026-12-16T01:50:00Z",
+        "hostname": "SERVER-01",
+        "user": "system",
+        "process": "svchost.exe",
+        "event_type": "process_execution",
+        "severity": "informational"
+    },
+    {
+        "timestamp": "2026-12-16T02:17:00Z",
+        "hostname": "SERVER-01",
+        "user": "administrator",
+        "process": "powershell.exe",
+        "event_type": "suspicious_process_execution",
+        "severity": "high"
+    },
+    {
+        "timestamp": "2026-12-16T02:22:00Z",
+        "hostname": "SERVER-01",
+        "user": "administrator",
+        "event_type": "unusual_file_access",
+        "file_path": "C:\\Company\\Finance",
+        "severity": "high"
+    }
+]
